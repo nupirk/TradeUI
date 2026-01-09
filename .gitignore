@@ -32,12 +32,15 @@ migrate_working_dir/
 .pub/
 /build/
 /coverage/
-
+/lib/firebase_options.dart
 # Symbolication related
 app.*.symbols
 
 # Obfuscation related
 app.*.map.json
+
+# Firebase configuration (contains API keys)
+lib/firebase_options.dart
 
 # Android Studio will place build artifacts here
 /android/app/debug
